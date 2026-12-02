@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: mnpum-cgfro
+created: 2026-08-19T19:28:05-04:00

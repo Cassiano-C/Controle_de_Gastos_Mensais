@@ -1,0 +1,16 @@
+// Caches de compilação do Android/Gradle
+(?d).gradle
+(?d)build
+(?d)captures
+(?d).externalNativeBuild
+(?d).cxx
+
+// Configurações do ambiente da IDE e locais
+local.properties
+*.iml
+(?d).idea
+
+// Arquivos temporários e de SO
+.DS_Store
+Thumbs.db
+*.log
