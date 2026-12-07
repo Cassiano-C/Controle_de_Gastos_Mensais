@@ -1,25 +1,41 @@
-# Fluxo Mensal 
+# Fluxo Mensal
 
-Um app criado para ser fazer o controle de mesal das despessas, com um entuito de receber um valor de entrada e depois debitar valores de notas e recibos de produtos inceridos naquele mês, para que assim gerar um PDF como relatorio e por fim poder imprimir esse relatorio.
+Aplicativo Android desenvolvido para facilitar o controle financeiro mensal e a prestação de contas de despesas.
+
+O sistema permite registrar um valor inicial recebido para administração de determinado local, lançar despesas realizadas ao longo do mês e acompanhar o saldo disponível. Ao final do período, os dados são organizados em um relatório PDF, permitindo sua visualização, impressão e apresentação ao responsável.
 
 ## Objetivo
-Facilitar a criação de relatroios de gastos mesais de pessoas que recebem um alto valor em dinheiro para cuidar de um lugar, na onde no final do mês tem que entragar um relatorio para um superior relatando os gastos.
+
+Simplificar o gerenciamento de recursos financeiros e a elaboração de relatórios mensais de despesas.
+
+O aplicativo é voltado principalmente para pessoas responsáveis pela administração de recursos financeiros de um estabelecimento, residência ou outro local, que precisam registrar os gastos realizados e apresentar uma prestação de contas periódica a um superior ou responsável.
 
 ## Funcionalidades
-- Cadastro de despesas
-- Gerenciamento mensal
-- Consulta de gastos
+
+- **Gerenciamento mensal:** organização das movimentações financeiras por mês.
+- **Controle de orçamento:** registro do valor inicial recebido e acompanhamento do saldo disponível.
+- **Cadastro de despesas:** lançamento de gastos realizados durante o período.
+- **Resumo financeiro:** visualização dos valores recebidos, gastos e saldo restante.
+- **Relatórios PDF:** geração de relatórios mensais para prestação de contas.
+- **Impressão:** possibilidade de imprimir ou compartilhar os relatórios gerados.
 
 ## Tecnologias
-- Kotlin
-- Jetpack Compose
-- Room
+
+- **Kotlin:** linguagem principal de desenvolvimento.
+- **Jetpack Compose:** construção da interface utilizando UI declarativa.
+- **Room:** persistência e gerenciamento dos dados locais.
 
 ## Estrutura do projeto
-- Docs
+
+A organização do projeto e suas decisões técnicas estão documentadas em [`docs/`](docs/).
 
 ## Documentação
+
 - [Visão do Projeto](docs/PROJECT.md)
 - [Requisitos](docs/REQUIREMENTS.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Arquitetura](docs/ARCHITECTURE.md)
+
+## Status do projeto
+
+🚧 Em desenvolvimento — nova versão em Kotlin, com reformulação da interface e expansão das funcionalidades.
